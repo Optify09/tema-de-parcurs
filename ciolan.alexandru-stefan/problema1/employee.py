@@ -1,12 +1,12 @@
 class Employee:
     """Common base class for all employees"""
-    empCount = 0
+    emp_count = 0
 
     def __init__(self, name, salary):
         self.name = name
         self.salary = salary
         self.tasks = {} # dict with task_name:status
-        Employee.empCount += 1
+        Employee.emp_count += 1
 
     def display_emp_count(self):
         "Displays the number of employees"
@@ -16,7 +16,7 @@ class Employee:
         print("Name : ", self.name, ", Salary: ", self.salary)
 
     def __del__ (self):
-        Employee.empCount -=1
+        Employee.emp_count -=1
 
 
     def update_salary(self, new_salary):
@@ -46,7 +46,5 @@ class Employee:
             if self.tasks[name] == status:
                 print(name)
 
-
-emp1=Employee("Alin","5000")
-                
-
+if __name__ == "__main__":
+    emp1=Employee("Alin","5000")                
