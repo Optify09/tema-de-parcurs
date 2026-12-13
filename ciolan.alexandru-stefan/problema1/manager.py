@@ -16,7 +16,3 @@ class Manager(Employee):
     def __del__(self):
         super().__del__()
         Manager.mgr_count-=1
-
-if __name__ == "__main__":
-    man1 = Manager("Alex", "5000", {"Code reviewer":"New"}, "Dev", "E58_Ciolan")
-    man1.display_employee()
