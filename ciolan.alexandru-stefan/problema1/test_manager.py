@@ -27,7 +27,7 @@ def test_deleting_manager_decrements_mgr_count_emp_count():
     assert Manager.mgr_count == before_mgr_count - 1
     assert Employee.emp_count == before_emp_count - 1
 
-def test_display_prints_positon(capsys):
+def test_display_prints_position(capsys):
     m = Manager("Andrei", "3000", {"Sprint planning": "In progress"},"QA", "E58_Ciolan")
     m.display_employee()
     output = capsys.readouterr().out
@@ -36,4 +36,11 @@ def test_display_prints_positon(capsys):
     assert "3000" not in output
     assert "Sprint planning" not in output
     assert "E58_Ciolan" not in output
-    
+
+def test_manager_saves_attributes():
+    m = Manager("Andrei", "3000", {"Sprint planning": "In progress"},"QA", "E58_Ciolan")
+    assert m.name == "Andrei"
+    assert m.salary == "3000"
+    assert m.tasks == {"Sprint planning": "In progress"}
+    assert m.position == "QA"
+    assert m.department == "E58_Ciolan"
