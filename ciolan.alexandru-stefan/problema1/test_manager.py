@@ -18,3 +18,11 @@ def test_creating_employee_not_increments_mgr_count():
     e = Employee("Calin", "1500")
     assert Manager.mgr_count == before_mgr_count
     assert Employee.emp_count == before_emp_count+1
+
+def test_deleting_manager_decrements_mgr_count_emp_count():
+    m = Manager("Andrei", "3000", {"Sprint planning": "In progress"},"QA", "E58_Ciolan")
+    before_mgr_count = Manager.mgr_count
+    before_emp_count = Employee.emp_count
+    del m
+    assert Manager.mgr_count == before_mgr_count - 1
+    assert Employee.emp_count == before_emp_count - 1
