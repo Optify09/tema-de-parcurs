@@ -1,0 +1,20 @@
+from employee import Employee
+from manager import Manager
+
+def test_manager_is_employee():
+    m = Manager("Andrei", "3000", {"Sprint planning": "In progress"},"QA", "E58_Ciolan")
+    assert isinstance(m, Employee)  
+
+def test_creating_manager_increments_count():
+    before_mgr_count = Manager.mgr_count
+    before_emp_count = Employee.emp_count
+    m = Manager("Andrei", "3000", {"Sprint planning": "In progress"},"QA", "E58_Ciolan")
+    assert Manager.mgr_count == before_mgr_count + 1
+    assert Employee.emp_count == before_emp_count + 1
+
+def test_creating_employee_not_increments_mgr_count():
+    before_mgr_count = Manager.mgr_count
+    before_emp_count = Employee.emp_count
+    e = Employee("Calin", "1500")
+    assert Manager.mgr_count == before_mgr_count
+    assert Employee.emp_count == before_emp_count+1
