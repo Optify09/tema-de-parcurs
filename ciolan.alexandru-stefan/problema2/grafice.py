@@ -1,18 +1,24 @@
 import pandas as pd
 import matplotlib.pyplot as plt
 
-df = pd.read_csv("data.csv")
-
 X = len("Alexandru-Stefan")
 Y = len("Ciolan")
 
-grafic1 = df.plot(title = "Toate valorile")
-plt.show()
+def read_data():
+    return pd.read_csv("data.csv")
 
-primele_X = df.head(X)[["Durata", "Puls", "Calorii"]]
-grafic2 = primele_X.plot(title = f"Primele {X} valori")
-plt.show()
+def create_plots(df):
+    grafic1 = df.plot(title = "Toate valorile")
 
-ultimele_Y = df.tail(Y)[["Durata", "Puls"]]
-grafic3 = ultimele_Y.plot(title = f"Ultimele {Y} valori", color = ["orange", "blue"], marker = ".")
-plt.show()
+    primele_X = df.head(X)[["Durata", "Puls", "Calorii"]]
+    grafic2 = primele_X.plot(title = f"Primele {X} valori")
+    
+    ultimele_Y = df.tail(Y)[["Durata", "Puls"]]
+    grafic3 = ultimele_Y.plot(title = f"Ultimele {Y} valori", color = ["orange", "blue"], marker = ".")
+
+    return grafic1, grafic2, grafic3
+
+if __name__ == "__main__":
+    df = read_data()
+    create_plots(df)
+    plt.show()
