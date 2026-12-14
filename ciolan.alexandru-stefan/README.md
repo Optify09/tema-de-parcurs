@@ -4,7 +4,7 @@
 - **Grupa:** 423E
 - **Echipa:** E58
 - **Seria:** E, prof. Voiculescu
-- **GitHub:** https://github.com/Optify09/tema-de-parcurs/tree/ciolan.alexandru-stefan
+- **GitHub:** https://github.com/Optify09/tema-de-parcurs/tree/ciolan.alexandru-stefan/ciolan.alexandru-stefan
 
 ---
 
