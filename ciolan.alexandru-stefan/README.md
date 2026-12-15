@@ -165,3 +165,4 @@ Documentație oficială:
 - matplotlib, backend-uri: https://matplotlib.org/stable/users/explain/figure/backends.html
 - Flask, Quickstart: https://flask.palletsprojects.com/en/stable/quickstart/
 - pytest, `capsys`: https://docs.pytest.org/en/stable/how-to/capture-stdout-stderr.html
+- https://claude.ai/code/cshk_01Tgz1rpYYHkanoHKD8pKuEj13XKL3Qh2QYjMHFp83x6Ku
